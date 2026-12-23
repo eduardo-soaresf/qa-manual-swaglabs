@@ -99,9 +99,7 @@ Os testes serão executados utilizando as massas de teste disponibilizadas pela 
 
 #### Senha
 
-```text
-secret_sauce
-```
+`secret_sauce`
 
 ## 5. Estratégia de Testes
 
