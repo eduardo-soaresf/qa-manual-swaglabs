@@ -112,7 +112,7 @@ A estratégia será organizada por histórias de usuário, considerando suas reg
 As atividades incluem:
 
 - Análise dos requisitos e critérios de aceitação.
-- Elaboração e organização dos casos de teste no Qase.
+- Elaboração e organização dos casos de teste no Xray.
 - Execução dos testes funcionais e dos principais fluxos de ponta a ponta.
 - Registro dos resultados e evidências das execuções.
 - Identificação e documentação de defeitos no Jira, incluindo descrição, passos para reprodução, resultado esperado, resultado obtido e evidências.
@@ -130,15 +130,14 @@ Para iniciar a execução dos testes, os seguintes critérios devem ser atendido
 - Comportamentos esperados documentados.
 - Ambiente de testes acessível e operacional.
 - Dados de teste disponíveis.
-- Casos de teste elaborados e cadastrados no Qase.
+- Casos de teste elaborados e cadastrados no Xray.
 
 ## 7. Critérios de Saída
 
 A etapa de testes será considerada concluída quando:
 
-- Todos os casos de teste planejados devem ter sido executados ou ter seu impedimento devidamente justificado.
-- Os resultados das execuções devem estar registrados no Qase.
-- Os resultados das execuções estiverem registrados no Qase.
+- Todos os casos de teste planejados tiverem sido executados ou apresentarem impedimentos devidamente justificados.
+- Os resultados das execuções estiverem registrados no Xray.
 - As evidências relevantes estiverem documentadas.
 - Os defeitos identificados estiverem registrados no Jira.
 - Os defeitos corrigidos tiverem sido retestados.
@@ -158,7 +157,7 @@ Serão aplicados os seguintes tipos de teste:
 ## 9. Ferramentas e Tecnologias
 
 - **Jira:** gerenciamento das histórias de usuário, critérios de aceitação, backlog e registro de defeitos.
-- **Qase:** organização dos casos de teste, execução, resultados e evidências.
+- **Xray:** organização dos casos de teste, execução, resultados e evidências.
 - **GitHub:** documentação do projeto, versionamento e histórico das atividades.
 - **Google Chrome:** navegador utilizado para execução dos testes.
 - **Swag Labs:** aplicação web utilizada como objeto de testes.
